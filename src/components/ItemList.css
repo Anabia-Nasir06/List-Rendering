@@ -1,0 +1,56 @@
+/* Container */
+.list-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  background: #f0f4f8;
+  padding: 30px 20px;
+  min-height: 60vh;
+}
+
+/* Heading */
+.list-container h2 {
+  color: #2563eb;
+  margin-bottom: 20px;
+}
+
+/* List items */
+ul {
+  list-style: none;
+  padding: 0;
+  width: 300px;
+}
+
+.list-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 10px 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+/* Remove button */
+.remove-btn {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 6px;
+  background-color: #ef4444;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.remove-btn:hover {
+  background-color: #b91c1c;
+}
+
+/* Empty list message */
+.empty-msg {
+  margin-top: 20px;
+  color: #6b7280;
+  font-style: italic;
+}
